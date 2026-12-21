@@ -1,4 +1,4 @@
-# dp2dag — two disjoint paths in a DAG (Maven project)
+# Edge Disjointed Paths in Planar Graphs — Parallelized Evaluation (Maven project)
 
 Implementation of the query data structure and decision procedure of
 
